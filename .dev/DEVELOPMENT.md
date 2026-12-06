@@ -61,7 +61,3 @@ python -B -m unittest discover -s .dev/tests -v
 | Rebuild and recovery | File and directory records, gzip header, relocated index, denied entries or roots, reparse-point traversal, failed validation or replacement, and stale or locked temporary files |
 | Search | Name/path scopes, exclusions, quoting, match counts and limits, no filesystem access during filtering, and highlight placement |
 | GUI logic | Context menu contents, first launch and stale-index prompts, progress and shortcut locking |
-
-## Project history
-
-The original [specification](https://github.com/butschek/fsearch/blob/96303f3929c8a904cf8073f389d08e61ff5494a0/.dev/SPEZIFIKATION.md) and [migration plan](https://github.com/butschek/fsearch/blob/96303f3929c8a904cf8073f389d08e61ff5494a0/.dev/UMBAUPLAN.md) are preserved in Git history. Use this guide for the current implementation.

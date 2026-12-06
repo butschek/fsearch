@@ -15,8 +15,6 @@ fsearch is a portable desktop tool for finding files and folders on local drives
 
 ![fsearch on Windows with highlighted demo search results, the About dialog, and the search folder settings](screenshot.png)
 
-<!-- [RELEASE ZIP FILENAME] Once the first release ZIP is uploaded, point the download badge at https://github.com/butschek/fsearch/releases/latest/download/fsearch.zip (proposed asset name: fsearch.zip). -->
-
 ## Highlights
 
 - **Search as you type.** Find files and folders by name, or narrow your results using the full path.
